@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "../../../ironstrongreal"
+		},
+		{
+			"path": "../assets"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../base44"
+		}
+	],
+	"settings": {}
+}
